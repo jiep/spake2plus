@@ -1,2 +1,2 @@
-cryptography==50.0.1
+cryptography==51.0.1
 ecpy==1.2.5
